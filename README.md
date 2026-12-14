@@ -4,17 +4,18 @@ Runs entirely on your machine: Ollama (LLM + embeddings), FastAPI, and a small w
 
 ## Setup
 1. Install Ollama from https://ollama.com and pull two models:
+  
+# Ubunu Host:
    ```
-**Ubunu Host:**
    #apt install python3-pip  (for Ubuntu Host)
    #curl -fsSL https://ollama.com/install.sh | sh
-
-**Windows Host:**
+   ```
+# Windows Host:
    Download Ollama:
    https://ollama.com/download/windows
        [OR]
    irm https://ollama.com/install.ps1 | iex
-   
+   ``` 
    ollama pull llama3.2
    ollama pull nomic-embed-text
    ```
